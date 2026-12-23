@@ -459,6 +459,7 @@
   .log-row { display: grid; grid-template-columns: 9rem 1fr; gap: 1.5rem; padding: 1.1rem 1.4rem; align-items: baseline; }
   .log-row time { justify-self: start; background: var(--cyan); color: var(--on-color); border: var(--bw) solid var(--line); padding: .1rem .5rem; line-height: 1.5; }
   .log-row .what { color: var(--ink); font-weight: 700; }
+  .log-row .what a { color: inherit; text-underline-offset: .2em; }
   .log-row .what small { display: block; color: var(--ink-3); font-size: var(--step--1); font-weight: 400; line-height: 1.7; margin-top: .15rem; }
   @media (max-width: 34rem) {
     .log-row { grid-template-columns: 1fr; gap: .5rem; }
@@ -587,8 +588,9 @@
   .round-foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1rem; padding: 1.05rem 1.4rem; border-top: var(--bw) solid var(--line); }
   .round-fee { font-weight: 900; letter-spacing: -.02em; }
   .round-fee-note { color: var(--ink-3); font-size: var(--step--1); }
+  .round-done { margin-left: auto; font-weight: 900; letter-spacing: -.02em; }
   .round-apply { margin-left: auto; padding: .9rem 1.5rem; font-size: var(--step-0); font-weight: 900; letter-spacing: -.01em; }
-  @media (max-width: 40rem) { .round-apply { margin-left: 0; width: 100%; justify-content: center; } }
+  @media (max-width: 40rem) { .round-done { margin-left: 0; } .round-apply { margin-left: 0; width: 100%; justify-content: center; } }
 </style>
 </head>
 <body>
@@ -640,7 +642,7 @@
       </div>
     </div>
     <div class="stats">
-      <div class="stat box fill" style="--c: var(--yellow)"><span class="v" data-count-members>11</span><span class="k">함께하는 사람</span></div>
+      <div class="stat box fill" style="--c: var(--yellow)"><span class="v" data-count-members>17</span><span class="k">함께하는 사람</span></div>
       <div class="stat box"><span class="v">격주</span><span class="k">토요일 두 시간</span></div>
       <div class="stat box fill" style="--c: var(--cyan)"><span class="v">분기 1회</span><span class="k">오프라인 세미나</span></div>
       <div class="stat box"><span class="v">0원</span><span class="k">회비</span></div>
@@ -983,8 +985,8 @@
         </ol>
         <div class="round-foot">
           <span class="round-fee">회비 2만원</span>
-          <span class="round-fee-note">피자와 콜라가 나옵니다.</span>
-          <a class="btn btn-ink round-apply" href="https://forms.gle/jRpcbNcGs41nQ8aR7" target="_blank" rel="noopener">이번 판 신청하기 <span aria-hidden="true">&rarr;</span></a>
+          <span class="round-fee-note">피자와 콜라가 나왔습니다.</span>
+          <span class="round-done">1회는 마쳤습니다</span>
         </div>
       </div>
       <p class="dim">일정과 장소는 회차마다 따로 알려드립니다.</p>
@@ -997,12 +999,16 @@
       <h2>무엇을 읽고 <span class="nb">무엇을 굴리고</span> 있는지</h2>
       <div class="log">
         <div class="log-row box">
+          <time class="mono" datetime="2026-11-06">2026.11.06</time>
+          <span class="what">전자신문에 오랩실이 소개됐습니다<small><a href="https://www.etnews.com/20261106000047" target="_blank" rel="noopener">AI 리서치 커뮤니티 <span class="nb">&lsquo;오랩실&rsquo; 출범…</span><wbr><span class="nb">첫 오프라인 세미나</span> <span class="nb">&lsquo;오락실&rsquo; 성료</span></a></small></span>
+        </div>
+        <div class="log-row box">
           <time class="mono" datetime="2026-11-05">2026.11.05</time>
-          <span class="what">오락실 1회를 엽니다<small>저녁 7시 공덕역 프론트원<br><span class="nb">논문 발표 네 편,</span> <span class="nb">특강 한 편,</span> <span class="nb">패널 토크 두 판</span></small></span>
+          <span class="what">오락실 1회를 열었습니다<small>저녁 7시 공덕역 프론트원<br><span class="nb">논문 발표 네 편,</span> <span class="nb">특강 한 편,</span> <span class="nb">패널 토크 두 판</span></small></span>
         </div>
         <div class="log-row box">
           <time class="mono" datetime="2026-09-01">2026.09.01</time>
-          <span class="what">오랩실을 시작했습니다<small>세 사람이 모여 이름을 짓고 첫 모임 <span class="nb">일정을 잡고 있습니다</span></small></span>
+          <span class="what">오랩실을 시작했습니다<small>세 사람이 모여 이름을 짓고 첫 모임 <span class="nb">일정을 잡았습니다</span></small></span>
         </div>
       </div>
     </div>
